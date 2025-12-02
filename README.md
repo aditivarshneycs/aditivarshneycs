@@ -37,24 +37,6 @@ I love building products that are efficient, user-centric, and technically sound
 
 ---
 
-## 💼 Experience
-
-### 🌱 **Machine Learning & Data Science Intern — GLA University**  
-*Jun 2024 – Jul 2024*  
-- Built a **Linear Regression model** for used-car price prediction  
-- Improved forecast accuracy by **18%**  
-- Reduced preprocessing time by **30%**  
-- Boosted feature interpretability by **25%**
-
-### 🌐 **Web Development Trainee — Internshala Trainings Pvt. Ltd.**  
-*Jun 2023 – Sept 2023*  
-- Built a **full-stack Time Capsule Web App** using React + Node  
-- Improved UI speed by **40%**  
-- Optimized REST APIs to boost data retrieval by **25%**  
-- Enhanced user interaction performance by **22%**
-
----
-
 ## 🚀 Featured Projects
 
 ### 🌍 **EcoInsight – AI-Powered Environmental Monitoring**  
